@@ -11,3 +11,4 @@
 # Temporales
 work_*
 __pycache__/
+site/
